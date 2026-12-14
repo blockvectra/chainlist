@@ -4271,6 +4271,12 @@ export const extraRpcs = {
   61: {
     rpcs: [
       {
+        url: "https://api.blockvectra.com/v1/ethereum_classic_mainnet/public",
+        tracking: "limited",
+        trackingDetails:
+          "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
+      },
+      {
         url: "https://lb.routeme.sh/rpc/evm/61",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
@@ -5524,6 +5530,12 @@ export const extraRpcs = {
   },
   4326: {
     rpcs: [
+      {
+        url: "https://api.blockvectra.com/v1/megaeth_mainnet/public",
+        tracking: "limited",
+        trackingDetails:
+          "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
+      },
       {
         url: "https://lb.routeme.sh/rpc/evm/4326",
         tracking: "limited",
@@ -7436,6 +7448,12 @@ export const extraRpcs = {
   },
   167000: {
     rpcs: [
+      {
+        url: "https://api.blockvectra.com/v1/taiko_mainnet/public",
+        tracking: "limited",
+        trackingDetails:
+          "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
+      },
       {
         url: "https://lb.routeme.sh/rpc/evm/167000",
         tracking: "limited",
@@ -9905,6 +9923,12 @@ export const extraRpcs = {
   2741: {
     rpcs: [
       {
+        url: "https://api.blockvectra.com/v1/abstract_mainnet/public",
+        tracking: "limited",
+        trackingDetails:
+          "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
+      },
+      {
         url: "https://lb.routeme.sh/rpc/evm/2741",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
@@ -10649,6 +10673,12 @@ export const extraRpcs = {
   },
   43111: {
     rpcs: [
+      {
+        url: "https://api.blockvectra.com/v1/hemi_mainnet/public",
+        tracking: "limited",
+        trackingDetails:
+          "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
+      },
       {
         url: "https://lb.routeme.sh/rpc/evm/43111",
         tracking: "limited",
