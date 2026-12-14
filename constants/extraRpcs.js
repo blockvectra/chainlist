@@ -2624,6 +2624,12 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.drpc,
       },
       "https://rpc.swiftnodes.io/rpc/worldchain",
+      {
+        url: "https://api.blockvectra.com/v1/world_mainnet/public",
+        tracking: "limited",
+        trackingDetails:
+          "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
+      },
     ],
   },
   4801: {
@@ -5049,6 +5055,12 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
       },
+      {
+        url: "https://api.blockvectra.com/v1/zksync_mainnet/public",
+        tracking: "limited",
+        trackingDetails:
+          "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
+      },
     ],
   },
   196: {
@@ -5089,6 +5101,12 @@ export const extraRpcs = {
         url: "https://xlayer-mainnet.rpc.sentio.xyz",
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
+      },
+      {
+        url: "https://api.blockvectra.com/v1/xlayer_mainnet/public",
+        tracking: "limited",
+        trackingDetails:
+          "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
       },
     ],
   },
@@ -7243,6 +7261,12 @@ export const extraRpcs = {
         url: "https://rpc.driftguard.live/linea",
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
+      },
+      {
+        url: "https://api.blockvectra.com/v1/linea_mainnet/public",
+        tracking: "limited",
+        trackingDetails:
+          "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
       },
     ],
   },
@@ -9899,6 +9923,12 @@ export const extraRpcs = {
         url: "wss://bera.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
+      },
+      {
+        url: "https://api.blockvectra.com/v1/berachain_mainnet/public",
+        tracking: "limited",
+        trackingDetails:
+          "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
       },
     ],
   },
